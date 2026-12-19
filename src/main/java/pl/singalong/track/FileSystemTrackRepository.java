@@ -14,6 +14,10 @@ import java.nio.file.StandardCopyOption;
  */
 @Repository
 public class FileSystemTrackRepository implements TrackRepository {
+    private static final String RAW_AUDIO_FILE = "raw.mp3";
+    private static final String INSTRUMENTAL_FILE = "instrumental.mp3";
+    private static final String VOCALS_FILE = "vocals.mp3";
+    private static final String LYRICS_FILE = "lyrics.lrc";
     private final Path tracksRoot;
 
     public FileSystemTrackRepository(ApplicationProperties properties) {
@@ -22,7 +26,7 @@ public class FileSystemTrackRepository implements TrackRepository {
 
     @Override
     public TrackPaths resolvePaths(String videoId) {
-        if (videoId == null || videoId.isBlank()){
+        if (videoId == null || videoId.isBlank()) {
             throw new IllegalArgumentException("videoId cannot be blank/nullish");
         }
 
@@ -34,10 +38,10 @@ public class FileSystemTrackRepository implements TrackRepository {
         return new TrackPaths(
                 videoId,
                 directory,
-                directory.resolve("raw.mp3"),
-                directory.resolve("instrumental.mp3"),
-                directory.resolve("vocals.mp3"),
-                directory.resolve("lyrics.lrc")
+                directory.resolve(RAW_AUDIO_FILE),
+                directory.resolve(INSTRUMENTAL_FILE),
+                directory.resolve(VOCALS_FILE),
+                directory.resolve(LYRICS_FILE)
         );
     }
 
