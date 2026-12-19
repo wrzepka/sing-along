@@ -50,7 +50,7 @@ tracks/
 - [x] Benchmark processing time and GPU/VRAM usage on host machine
 
 ### Stage 2: Java Backend MVP
-- [ ] Define `TrackRepository` interface and implement `FileSystemTrackRepository` (`tracks/{videoId}/`)
+- [x] Define `TrackRepository` interface and implement `FileSystemTrackRepository` (`tracks/{videoId}/`)
 - [ ] Build `AudioPipelineService` using single-threaded `ExecutorService` (FIFO) and `ProcessBuilder`
 - [ ] Implement full `stdout`/`stderr` stream draining and process timeouts
 - [ ] Integrate LRCLIB API client (`https://lrclib.net/api/get`) for `.lrc` lyrics retrieval
