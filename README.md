@@ -40,14 +40,14 @@ tracks/
 ### Stage 0: Setup & Foundations
 - [x] Project concept and name (`SingAlong`)
 - [x] Architecture design (multi-room, dual-stem playback, filesystem cache)
-- [ ] Initialize Maven project (`pom.xml`), package structure (`pl.singalong`), and `LICENSE` (MIT)
-- [ ] Verify CLI tools in terminal (`yt-dlp`, `ffmpeg`, `audio-separator`)
+- [x] Initialize Maven project (`pom.xml`), package structure (`pl.singalong`), and `LICENSE` (MIT)
+- [x] Verify CLI tools in terminal (`yt-dlp`, `ffmpeg`, `audio-separator`)
 
 ### Stage 1: CLI Audio Pipeline Verification
-- [ ] Test downloading a sample track with `yt-dlp` by YouTube URL / `videoId`
-- [ ] Test converting/normalizing audio via `ffmpeg`
-- [ ] Test vocal/instrumental separation with `audio-separator` (Demucs / RoFormer)
-- [ ] Benchmark processing time and GPU/VRAM usage on host machine
+- [x] Test downloading a sample track with `yt-dlp` by YouTube URL / `videoId`
+- [x] Test converting/normalizing audio via `ffmpeg`
+- [x] Test vocal/instrumental separation with `audio-separator` (Demucs / RoFormer)
+- [x] Benchmark processing time and GPU/VRAM usage on host machine
 
 ### Stage 2: Java Backend MVP
 - [ ] Define `TrackRepository` interface and implement `FileSystemTrackRepository` (`tracks/{videoId}/`)
