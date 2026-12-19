@@ -13,6 +13,7 @@ app:
     yt-dlp-path: yt-dlp
     ffmpeg-path: ffmpeg
     audio-separator-path: audio-separator
+    separator-model: UVR-MDX-NET-Inst_HQ_3.onnx
     download-timeout-seconds: 120
     separation-timeout-seconds: 300
   queue:

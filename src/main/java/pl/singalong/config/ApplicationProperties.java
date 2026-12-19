@@ -17,6 +17,7 @@ public record ApplicationProperties(
         String ytDlpPath,
         String ffmpegPath,
         String audioSeparatorPath,
+        String separatorModel,
         int downloadTimeoutSeconds,
         int separationTimeoutSeconds
     ){}
